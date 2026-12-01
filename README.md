@@ -2,7 +2,7 @@
 
 ### Cenk Çetin 
 
-Senior Designer • Developer • AI Systems
+Senior Designer • Developer • AI Engineer
 <br>
 <br>
 I began my career at an early age, gaining hands-on experience behind the scenes of the media and technology industries. Over the years, I have built a multidisciplinary background in digital design, web technologies, software development, e-commerce, and digital marketing. Combining this experience with an entrepreneurial mindset, I deliver end-to-end digital solutions for brands.
